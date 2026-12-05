@@ -348,7 +348,8 @@ Các file kiểm đã PASS:
 - `probe_bai2_custom.py` — **34 mục**: bộ mẫu mặc định; bật TỰ DẠY; dạy
   P010…P999; MAIN tự do + `CALL SUB1`; chạy PLAY; giữ điểm/MAIN qua
   chuyển tab; quay bộ mẫu; MC REMOTE chạy đúng MAIN tự soạn + OT#3 — PASS.
-- `--selftest` & `--selftest-gl` — exit 0, 5 ảnh `ui_shots`.
+- `--selftest` & `--selftest-gl` — exit 0, **6 ảnh** `ui_shots` (thêm
+  `2b_bai2_teach` — tab tự dạy Bài 2).
 - 3D: 2 cột gantry đặt **sau** bàn xoay/thùng (y=290), thanh nối ra
   trước — không thiết bị nào bị xuyên qua; kiểm bằng ảnh `ui_shots`.
 

@@ -31,14 +31,17 @@ python Robot_Simulate.py --selftest-gl # kiểm tra OpenGL thật
 ## Cấu trúc
 
 ```
-Robot_Simulate/
-├── Robot_Simulate.py          # điểm khởi động
-├── requirements.txt
-├── TÀI_LIỆU_THỰC_HIỆN.md      # tài liệu chi tiết 4 bài + kiểm thử
-└── robot_sim/
-    ├── app.py                 # GUI, selftest
-    ├── core/                  # động học, robot, MC, I/O, HSES
-    └── ui/                    # panel, 3D OpenGL, PC Client
+.
+├── README.md
+├── Robot_Simulate.slnx        # solution Visual Studio
+└── Robot_Simulate/
+    ├── Robot_Simulate.py      # điểm khởi động
+    ├── requirements.txt
+    ├── TÀI_LIỆU_THỰC_HIỆN.md  # tài liệu chi tiết 4 bài + kiểm thử
+    └── robot_sim/
+        ├── app.py             # GUI, selftest
+        ├── core/              # động học, robot, MC, I/O, HSES
+        └── ui/                # panel, 3D OpenGL, PC Client
 ```
 
 Tài liệu đầy đủ: [`Robot_Simulate/TÀI_LIỆU_THỰC_HIỆN.md`](Robot_Simulate/TÀI_LIỆU_THỰC_HIỆN.md)
