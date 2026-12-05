@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Môi trường ảo (không đưa thư viện vào repo)
+env/
+env1/
+.venv/
+venv/
+ENV/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build / đóng gói
+build/
+dist/
+*.egg-info/
+
+# Hệ điều hành / trình soạn thảo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Nhật ký chạy
+*.log

@@ -1,0 +1,64 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>1c496e01-666e-4732-a441-a110be483b68</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>Robot_Simulate.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>Robot_Simulate</Name>
+    <RootNamespace>Robot_Simulate</RootNamespace>
+    <InterpreterId>Global|PythonCore|3.14</InterpreterId>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Robot_Simulate.py" />
+    <Compile Include="robot_sim\__init__.py" />
+    <Compile Include="robot_sim\app.py" />
+    <Compile Include="robot_sim\core\__init__.py" />
+    <Compile Include="robot_sim\core\cell.py" />
+    <Compile Include="robot_sim\core\inform.py" />
+    <Compile Include="robot_sim\core\io_bus.py" />
+    <Compile Include="robot_sim\core\kinematics.py" />
+    <Compile Include="robot_sim\core\logger.py" />
+    <Compile Include="robot_sim\core\mc.py" />
+    <Compile Include="robot_sim\core\net_yerc.py" />
+    <Compile Include="robot_sim\core\robot.py" />
+    <Compile Include="robot_sim\ui\__init__.py" />
+    <Compile Include="robot_sim\ui\charts.py" />
+    <Compile Include="robot_sim\ui\gl3d.py" />
+    <Compile Include="robot_sim\ui\main_window.py" />
+    <Compile Include="robot_sim\ui\meshes.py" />
+    <Compile Include="robot_sim\ui\panels.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="robot_sim\" />
+    <Folder Include="robot_sim\core\" />
+    <Folder Include="robot_sim\ui\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="requirements.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <InterpreterReference Include="Global|PythonCore|3.14" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>
